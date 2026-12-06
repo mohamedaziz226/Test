@@ -1,0 +1,354 @@
+{
+  "fiches/fiche_fr.png": {
+    "lang": "fr",
+    "nom_entreprise": "Atlas Numérique Services SARL",
+    "matricule_fiscal": "1548723/K/A/M/000",
+    "adresse": "27, Avenue des Oliviers, Immeuble Le Jasmin, 3000 Sfax, Tunisie",
+    "variante": "propre",
+    "jeu": "fiches"
+  },
+  "variantes/fiche_fr_rotation.png": {
+    "lang": "fr",
+    "nom_entreprise": "Atlas Numérique Services SARL",
+    "matricule_fiscal": "1548723/K/A/M/000",
+    "adresse": "27, Avenue des Oliviers, Immeuble Le Jasmin, 3000 Sfax, Tunisie",
+    "variante": "rotation",
+    "jeu": "variantes"
+  },
+  "variantes/fiche_fr_flou.png": {
+    "lang": "fr",
+    "nom_entreprise": "Atlas Numérique Services SARL",
+    "matricule_fiscal": "1548723/K/A/M/000",
+    "adresse": "27, Avenue des Oliviers, Immeuble Le Jasmin, 3000 Sfax, Tunisie",
+    "variante": "flou",
+    "jeu": "variantes"
+  },
+  "variantes/fiche_fr_bruit.png": {
+    "lang": "fr",
+    "nom_entreprise": "Atlas Numérique Services SARL",
+    "matricule_fiscal": "1548723/K/A/M/000",
+    "adresse": "27, Avenue des Oliviers, Immeuble Le Jasmin, 3000 Sfax, Tunisie",
+    "variante": "bruit",
+    "jeu": "variantes"
+  },
+  "variantes/fiche_fr_ombre.png": {
+    "lang": "fr",
+    "nom_entreprise": "Atlas Numérique Services SARL",
+    "matricule_fiscal": "1548723/K/A/M/000",
+    "adresse": "27, Avenue des Oliviers, Immeuble Le Jasmin, 3000 Sfax, Tunisie",
+    "variante": "ombre",
+    "jeu": "variantes"
+  },
+  "variantes/fiche_fr_basse_res.png": {
+    "lang": "fr",
+    "nom_entreprise": "Atlas Numérique Services SARL",
+    "matricule_fiscal": "1548723/K/A/M/000",
+    "adresse": "27, Avenue des Oliviers, Immeuble Le Jasmin, 3000 Sfax, Tunisie",
+    "variante": "basse_res",
+    "jeu": "variantes"
+  },
+  "variantes/fiche_fr_photo_mixte.png": {
+    "lang": "fr",
+    "nom_entreprise": "Atlas Numérique Services SARL",
+    "matricule_fiscal": "1548723/K/A/M/000",
+    "adresse": "27, Avenue des Oliviers, Immeuble Le Jasmin, 3000 Sfax, Tunisie",
+    "variante": "photo_mixte",
+    "jeu": "variantes"
+  },
+  "fiches/fiche_ar.png": {
+    "lang": "ar",
+    "nom_entreprise": "شركة النخيل للحلول الذكية",
+    "matricule_fiscal": "0926415/B/P/M/000",
+    "adresse": "15 شارع الياسمين، حي الزيتون، 4000 سوسة، تونس",
+    "variante": "propre",
+    "jeu": "fiches"
+  },
+  "variantes/fiche_ar_rotation.png": {
+    "lang": "ar",
+    "nom_entreprise": "شركة النخيل للحلول الذكية",
+    "matricule_fiscal": "0926415/B/P/M/000",
+    "adresse": "15 شارع الياسمين، حي الزيتون، 4000 سوسة، تونس",
+    "variante": "rotation",
+    "jeu": "variantes"
+  },
+  "variantes/fiche_ar_flou.png": {
+    "lang": "ar",
+    "nom_entreprise": "شركة النخيل للحلول الذكية",
+    "matricule_fiscal": "0926415/B/P/M/000",
+    "adresse": "15 شارع الياسمين، حي الزيتون، 4000 سوسة، تونس",
+    "variante": "flou",
+    "jeu": "variantes"
+  },
+  "variantes/fiche_ar_bruit.png": {
+    "lang": "ar",
+    "nom_entreprise": "شركة النخيل للحلول الذكية",
+    "matricule_fiscal": "0926415/B/P/M/000",
+    "adresse": "15 شارع الياسمين، حي الزيتون، 4000 سوسة، تونس",
+    "variante": "bruit",
+    "jeu": "variantes"
+  },
+  "variantes/fiche_ar_ombre.png": {
+    "lang": "ar",
+    "nom_entreprise": "شركة النخيل للحلول الذكية",
+    "matricule_fiscal": "0926415/B/P/M/000",
+    "adresse": "15 شارع الياسمين، حي الزيتون، 4000 سوسة، تونس",
+    "variante": "ombre",
+    "jeu": "variantes"
+  },
+  "variantes/fiche_ar_basse_res.png": {
+    "lang": "ar",
+    "nom_entreprise": "شركة النخيل للحلول الذكية",
+    "matricule_fiscal": "0926415/B/P/M/000",
+    "adresse": "15 شارع الياسمين، حي الزيتون، 4000 سوسة، تونس",
+    "variante": "basse_res",
+    "jeu": "variantes"
+  },
+  "variantes/fiche_ar_photo_mixte.png": {
+    "lang": "ar",
+    "nom_entreprise": "شركة النخيل للحلول الذكية",
+    "matricule_fiscal": "0926415/B/P/M/000",
+    "adresse": "15 شارع الياسمين، حي الزيتون، 4000 سوسة، تونس",
+    "variante": "photo_mixte",
+    "jeu": "variantes"
+  },
+  "test_aleatoire/fr_00_propre.png": {
+    "lang": "fr",
+    "nom_entreprise": "Méditerranée Industries SUARL",
+    "matricule_fiscal": "8586960/X/A/P/000",
+    "adresse": "160, Boulevard de l'Environnement, 8000 Nabeul, Tunisie",
+    "variante": "propre",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/fr_01_rotation.png": {
+    "lang": "fr",
+    "nom_entreprise": "Boréal Conseil SARL",
+    "matricule_fiscal": "1354318/D/P/M/000",
+    "adresse": "3, Boulevard de l'Environnement, 7000 Bizerte, Tunisie",
+    "variante": "rotation",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/fr_02_flou.png": {
+    "lang": "fr",
+    "nom_entreprise": "Orion Technologies SA",
+    "matricule_fiscal": "5832730/M/D/E/000",
+    "adresse": "88, Rue des Palmiers, 1002 Tunis, Tunisie",
+    "variante": "flou",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/fr_03_bruit.png": {
+    "lang": "fr",
+    "nom_entreprise": "Carthage Technologies SARL",
+    "matricule_fiscal": "9687556/K/A/C/000",
+    "adresse": "119, Boulevard de l'Environnement, 4000 Sousse, Tunisie",
+    "variante": "bruit",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/fr_04_ombre.png": {
+    "lang": "fr",
+    "nom_entreprise": "Saphir Agroalimentaire SUARL",
+    "matricule_fiscal": "8362688/D/D/E/000",
+    "adresse": "126, Boulevard de l'Environnement, 8000 Nabeul, Tunisie",
+    "variante": "ombre",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/fr_05_basse_res.png": {
+    "lang": "fr",
+    "nom_entreprise": "Saphir Agroalimentaire SA",
+    "matricule_fiscal": "8605863/S/A/E/000",
+    "adresse": "34, Rue des Palmiers, 3000 Sfax, Tunisie",
+    "variante": "basse_res",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/fr_06_photo_mixte.png": {
+    "lang": "fr",
+    "nom_entreprise": "Saphir Technologies SARL",
+    "matricule_fiscal": "8088515/H/A/N/000",
+    "adresse": "140, Rue Ibn Khaldoun, 7000 Bizerte, Tunisie",
+    "variante": "photo_mixte",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/fr_07_propre.png": {
+    "lang": "fr",
+    "nom_entreprise": "Carthage Agroalimentaire SUARL",
+    "matricule_fiscal": "8420478/Z/D/N/000",
+    "adresse": "52, Rue Ibn Khaldoun, 7000 Bizerte, Tunisie",
+    "variante": "propre",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/fr_08_rotation.png": {
+    "lang": "fr",
+    "nom_entreprise": "Horizon Logistique SARL",
+    "matricule_fiscal": "7687780/S/D/C/000",
+    "adresse": "67, Boulevard de l'Environnement, 3000 Sfax, Tunisie",
+    "variante": "rotation",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/fr_09_flou.png": {
+    "lang": "fr",
+    "nom_entreprise": "Boréal Technologies SUARL",
+    "matricule_fiscal": "0564049/K/P/N/000",
+    "adresse": "113, Rue Ibn Khaldoun, 1002 Tunis, Tunisie",
+    "variante": "flou",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/fr_10_bruit.png": {
+    "lang": "fr",
+    "nom_entreprise": "Cèdre Technologies SUARL",
+    "matricule_fiscal": "8038740/C/P/N/000",
+    "adresse": "25, Avenue de la Liberté, 4000 Sousse, Tunisie",
+    "variante": "bruit",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/fr_11_ombre.png": {
+    "lang": "fr",
+    "nom_entreprise": "Cèdre Technologies SARL",
+    "matricule_fiscal": "1546333/A/D/E/000",
+    "adresse": "22, Avenue de la Liberté, 8000 Nabeul, Tunisie",
+    "variante": "ombre",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/fr_12_basse_res.png": {
+    "lang": "fr",
+    "nom_entreprise": "Méditerranée Agroalimentaire SARL",
+    "matricule_fiscal": "9167886/J/P/P/000",
+    "adresse": "81, Boulevard de l'Environnement, 1002 Tunis, Tunisie",
+    "variante": "basse_res",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/fr_13_photo_mixte.png": {
+    "lang": "fr",
+    "nom_entreprise": "Orion Technologies SUARL",
+    "matricule_fiscal": "2201443/W/N/C/000",
+    "adresse": "107, Avenue de la Liberté, 1002 Tunis, Tunisie",
+    "variante": "photo_mixte",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/fr_14_propre.png": {
+    "lang": "fr",
+    "nom_entreprise": "Carthage Agroalimentaire SA",
+    "matricule_fiscal": "6549947/E/N/P/000",
+    "adresse": "4, Rue des Palmiers, 7000 Bizerte, Tunisie",
+    "variante": "propre",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_00_propre.png": {
+    "lang": "ar",
+    "nom_entreprise": "مؤسسة الفجر للتجارة",
+    "matricule_fiscal": "5929115/A/A/E/000",
+    "adresse": "84 شارع البيئة، 7000 بنزرت، تونس",
+    "variante": "propre",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_01_rotation.png": {
+    "lang": "ar",
+    "nom_entreprise": "مؤسسة الريادة للتجارة",
+    "matricule_fiscal": "7827960/V/N/P/000",
+    "adresse": "152 نهج ابن خلدون، 3000 صفاقس، تونس",
+    "variante": "rotation",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_02_flou.png": {
+    "lang": "ar",
+    "nom_entreprise": "شركة الريادة للنقل",
+    "matricule_fiscal": "1166158/T/D/M/000",
+    "adresse": "166 نهج ابن خلدون، 3000 صفاقس، تونس",
+    "variante": "flou",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_03_bruit.png": {
+    "lang": "ar",
+    "nom_entreprise": "شركة الأمل للنقل",
+    "matricule_fiscal": "8117501/Z/A/P/000",
+    "adresse": "56 نهج ابن خلدون، 8000 نابل، تونس",
+    "variante": "bruit",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_04_ombre.png": {
+    "lang": "ar",
+    "nom_entreprise": "مؤسسة الياقوت للنقل",
+    "matricule_fiscal": "7136260/T/D/M/000",
+    "adresse": "79 نهج ابن خلدون، 7000 بنزرت، تونس",
+    "variante": "ombre",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_05_basse_res.png": {
+    "lang": "ar",
+    "nom_entreprise": "مؤسسة الياقوت للصناعات الغذائية",
+    "matricule_fiscal": "8348383/P/P/N/000",
+    "adresse": "84 نهج النخيل، 3000 صفاقس، تونس",
+    "variante": "basse_res",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_06_photo_mixte.png": {
+    "lang": "ar",
+    "nom_entreprise": "مؤسسة الفجر للبناء",
+    "matricule_fiscal": "1586554/G/B/M/000",
+    "adresse": "117 شارع البيئة، 1002 تونس العاصمة، تونس",
+    "variante": "photo_mixte",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_07_propre.png": {
+    "lang": "ar",
+    "nom_entreprise": "مؤسسة الياقوت للتجارة",
+    "matricule_fiscal": "2629981/M/N/E/000",
+    "adresse": "56 شارع الحرية، 8000 نابل، تونس",
+    "variante": "propre",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_08_rotation.png": {
+    "lang": "ar",
+    "nom_entreprise": "مؤسسة المنار للبناء",
+    "matricule_fiscal": "9442743/J/N/P/000",
+    "adresse": "68 شارع الحرية، 1002 تونس العاصمة، تونس",
+    "variante": "rotation",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_09_flou.png": {
+    "lang": "ar",
+    "nom_entreprise": "شركة الياقوت للتجارة",
+    "matricule_fiscal": "5976939/F/A/E/000",
+    "adresse": "71 شارع الحرية، 4000 سوسة، تونس",
+    "variante": "flou",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_10_bruit.png": {
+    "lang": "ar",
+    "nom_entreprise": "مؤسسة الريادة للخدمات",
+    "matricule_fiscal": "4297049/C/A/N/000",
+    "adresse": "107 شارع الحرية، 4000 سوسة، تونس",
+    "variante": "bruit",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_11_ombre.png": {
+    "lang": "ar",
+    "nom_entreprise": "شركة الفجر للخدمات",
+    "matricule_fiscal": "5199572/D/A/E/000",
+    "adresse": "90 شارع البيئة، 8000 نابل، تونس",
+    "variante": "ombre",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_12_basse_res.png": {
+    "lang": "ar",
+    "nom_entreprise": "مؤسسة الأمل للنقل",
+    "matricule_fiscal": "3617775/W/D/N/000",
+    "adresse": "176 شارع البيئة، 1002 تونس العاصمة، تونس",
+    "variante": "basse_res",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_13_photo_mixte.png": {
+    "lang": "ar",
+    "nom_entreprise": "مؤسسة البركة للصناعات الغذائية",
+    "matricule_fiscal": "0966882/Z/D/M/000",
+    "adresse": "178 شارع البيئة، 4000 سوسة، تونس",
+    "variante": "photo_mixte",
+    "jeu": "test_aleatoire"
+  },
+  "test_aleatoire/ar_14_propre.png": {
+    "lang": "ar",
+    "nom_entreprise": "مؤسسة الفجر للصناعات الغذائية",
+    "matricule_fiscal": "5349960/V/A/E/000",
+    "adresse": "51 شارع الحرية، 4000 سوسة، تونس",
+    "variante": "propre",
+    "jeu": "test_aleatoire"
+  }
+}

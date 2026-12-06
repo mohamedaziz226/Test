@@ -1,0 +1,41 @@
+[
+  {
+    "fichier": "fiche_fr.png",
+    "langue": "fr",
+    "nom_entreprise": "Atlas Numérique Services SARL",
+    "matricule_fiscal": "1548723/K/A/M/000",
+    "adresse": "27, Avenue des Oliviers, Immeuble Le Jasmin, 3000 Sfax, Tunisie",
+    "confiance": {
+      "nom_entreprise": 0.96,
+      "matricule_fiscal": 0.9,
+      "adresse": 0.95
+    },
+    "validation_humaine_requise": false,
+    "alertes": [],
+    "pretraitement": {
+      "bruit": 0.0,
+      "inclinaison_corrigee_deg": 0.0
+    }
+  },
+  {
+    "fichier": "fiche_ar.png",
+    "langue": "ar",
+    "nom_entreprise": "شركة النخيل للحلول الذكية",
+    "matricule_fiscal": "0926415/B/P/M/000",
+    "adresse": "15 شارع الياسمين، حي الزيتون، 4000 سوسة، تونس",
+    "confiance": {
+      "nom_entreprise": 0.74,
+      "matricule_fiscal": 0.89,
+      "adresse": 0.68
+    },
+    "validation_humaine_requise": true,
+    "alertes": [
+      "nom_entreprise : confiance faible",
+      "adresse : confiance faible"
+    ],
+    "pretraitement": {
+      "bruit": 0.0,
+      "inclinaison_corrigee_deg": 0.0
+    }
+  }
+]

@@ -1,0 +1,485 @@
+{
+  "global": {
+    "fiches|fr": {
+      "pipeline": {
+        "documents": 1,
+        "champs_exacts": "3/3",
+        "exactitude_pct": 100.0,
+        "cer_pct": 0.0,
+        "par_champ": {
+          "nom_entreprise": "1/1",
+          "matricule_fiscal": "1/1",
+          "adresse": "1/1"
+        }
+      },
+      "base": {
+        "documents": 1,
+        "champs_exacts": "0/3",
+        "exactitude_pct": 0.0,
+        "cer_pct": 100.0,
+        "par_champ": {
+          "nom_entreprise": "0/1",
+          "matricule_fiscal": "0/1",
+          "adresse": "0/1"
+        }
+      }
+    },
+    "fiches|ar": {
+      "pipeline": {
+        "documents": 1,
+        "champs_exacts": "3/3",
+        "exactitude_pct": 100.0,
+        "cer_pct": 0.0,
+        "par_champ": {
+          "nom_entreprise": "1/1",
+          "matricule_fiscal": "1/1",
+          "adresse": "1/1"
+        }
+      },
+      "base": {
+        "documents": 1,
+        "champs_exacts": "0/3",
+        "exactitude_pct": 0.0,
+        "cer_pct": 100.0,
+        "par_champ": {
+          "nom_entreprise": "0/1",
+          "matricule_fiscal": "0/1",
+          "adresse": "0/1"
+        }
+      }
+    },
+    "fiches|total": {
+      "pipeline": {
+        "documents": 2,
+        "champs_exacts": "6/6",
+        "exactitude_pct": 100.0,
+        "cer_pct": 0.0,
+        "par_champ": {
+          "nom_entreprise": "2/2",
+          "matricule_fiscal": "2/2",
+          "adresse": "2/2"
+        }
+      },
+      "base": {
+        "documents": 2,
+        "champs_exacts": "0/6",
+        "exactitude_pct": 0.0,
+        "cer_pct": 100.0,
+        "par_champ": {
+          "nom_entreprise": "0/2",
+          "matricule_fiscal": "0/2",
+          "adresse": "0/2"
+        }
+      }
+    },
+    "variantes|fr": {
+      "pipeline": {
+        "documents": 6,
+        "champs_exacts": "18/18",
+        "exactitude_pct": 100.0,
+        "cer_pct": 0.0,
+        "par_champ": {
+          "nom_entreprise": "6/6",
+          "matricule_fiscal": "6/6",
+          "adresse": "6/6"
+        }
+      },
+      "base": {
+        "documents": 6,
+        "champs_exacts": "5/18",
+        "exactitude_pct": 27.8,
+        "cer_pct": 56.57,
+        "par_champ": {
+          "nom_entreprise": "3/6",
+          "matricule_fiscal": "2/6",
+          "adresse": "0/6"
+        }
+      }
+    },
+    "variantes|ar": {
+      "pipeline": {
+        "documents": 6,
+        "champs_exacts": "16/18",
+        "exactitude_pct": 88.9,
+        "cer_pct": 0.38,
+        "par_champ": {
+          "nom_entreprise": "6/6",
+          "matricule_fiscal": "6/6",
+          "adresse": "4/6"
+        }
+      },
+      "base": {
+        "documents": 6,
+        "champs_exacts": "0/18",
+        "exactitude_pct": 0.0,
+        "cer_pct": 100.0,
+        "par_champ": {
+          "nom_entreprise": "0/6",
+          "matricule_fiscal": "0/6",
+          "adresse": "0/6"
+        }
+      }
+    },
+    "variantes|total": {
+      "pipeline": {
+        "documents": 12,
+        "champs_exacts": "34/36",
+        "exactitude_pct": 94.4,
+        "cer_pct": 0.17,
+        "par_champ": {
+          "nom_entreprise": "12/12",
+          "matricule_fiscal": "12/12",
+          "adresse": "10/12"
+        }
+      },
+      "base": {
+        "documents": 12,
+        "champs_exacts": "5/36",
+        "exactitude_pct": 13.9,
+        "cer_pct": 75.85,
+        "par_champ": {
+          "nom_entreprise": "3/12",
+          "matricule_fiscal": "2/12",
+          "adresse": "0/12"
+        }
+      }
+    },
+    "test_aleatoire|fr": {
+      "pipeline": {
+        "documents": 15,
+        "champs_exacts": "45/45",
+        "exactitude_pct": 100.0,
+        "cer_pct": 0.0,
+        "par_champ": {
+          "nom_entreprise": "15/15",
+          "matricule_fiscal": "15/15",
+          "adresse": "15/15"
+        }
+      },
+      "base": {
+        "documents": 15,
+        "champs_exacts": "21/45",
+        "exactitude_pct": 46.7,
+        "cer_pct": 54.22,
+        "par_champ": {
+          "nom_entreprise": "7/15",
+          "matricule_fiscal": "7/15",
+          "adresse": "7/15"
+        }
+      }
+    },
+    "test_aleatoire|ar": {
+      "pipeline": {
+        "documents": 15,
+        "champs_exacts": "38/45",
+        "exactitude_pct": 84.4,
+        "cer_pct": 1.67,
+        "par_champ": {
+          "nom_entreprise": "12/15",
+          "matricule_fiscal": "15/15",
+          "adresse": "11/15"
+        }
+      },
+      "base": {
+        "documents": 15,
+        "champs_exacts": "1/45",
+        "exactitude_pct": 2.2,
+        "cer_pct": 97.22,
+        "par_champ": {
+          "nom_entreprise": "1/15",
+          "matricule_fiscal": "0/15",
+          "adresse": "0/15"
+        }
+      }
+    },
+    "test_aleatoire|total": {
+      "pipeline": {
+        "documents": 30,
+        "champs_exacts": "83/90",
+        "exactitude_pct": 92.2,
+        "cer_pct": 0.74,
+        "par_champ": {
+          "nom_entreprise": "27/30",
+          "matricule_fiscal": "30/30",
+          "adresse": "26/30"
+        }
+      },
+      "base": {
+        "documents": 30,
+        "champs_exacts": "22/90",
+        "exactitude_pct": 24.4,
+        "cer_pct": 73.32,
+        "par_champ": {
+          "nom_entreprise": "8/30",
+          "matricule_fiscal": "7/30",
+          "adresse": "7/30"
+        }
+      }
+    }
+  },
+  "details": [
+    {
+      "image": "variantes/fiche_ar_bruit.png",
+      "champ": "adresse",
+      "attendu": "15 شارع الياسمين، حي الزيتون، 4000 سوسة، تونس",
+      "obtenu": "15 شارع الباسمين، حي الزيتون، 4000 سوسة، تونس",
+      "signale": true,
+      "confiance": 0.68
+    },
+    {
+      "image": "variantes/fiche_ar_photo_mixte.png",
+      "champ": "adresse",
+      "attendu": "15 شارع الياسمين، حي الزيتون، 4000 سوسة، تونس",
+      "obtenu": "15 شارع الباسمين، حي الزيتون، 4000 سوسة، تونس",
+      "signale": true,
+      "confiance": 0.74
+    },
+    {
+      "image": "test_aleatoire/ar_02_flou.png",
+      "champ": "nom_entreprise",
+      "attendu": "شركة الريادة للنقل",
+      "obtenu": "شركة الريادة للتقل",
+      "signale": true,
+      "confiance": 0.39
+    },
+    {
+      "image": "test_aleatoire/ar_03_bruit.png",
+      "champ": "nom_entreprise",
+      "attendu": "شركة الأمل للنقل",
+      "obtenu": "لقنلل شركة الأمل",
+      "signale": true,
+      "confiance": 0.65
+    },
+    {
+      "image": "test_aleatoire/ar_03_bruit.png",
+      "champ": "adresse",
+      "attendu": "56 نهج ابن خلدون، 8000 نابل، تونس",
+      "obtenu": "56 نهج ابن خلدون، 8000 تابل، تونس",
+      "signale": true,
+      "confiance": 0.68
+    },
+    {
+      "image": "test_aleatoire/ar_05_basse_res.png",
+      "champ": "adresse",
+      "attendu": "84 نهج النخيل، 3000 صفاقس، تونس",
+      "obtenu": "864 نهج النخيل، 3000 صفاقس، تونس",
+      "signale": true,
+      "confiance": 0.64
+    },
+    {
+      "image": "test_aleatoire/ar_08_rotation.png",
+      "champ": "nom_entreprise",
+      "attendu": "مؤسسة المنار للبناء",
+      "obtenu": "مؤسسة المثار للبناء",
+      "signale": true,
+      "confiance": 0.61
+    },
+    {
+      "image": "test_aleatoire/ar_11_ombre.png",
+      "champ": "adresse",
+      "attendu": "90 شارع البيئة، 8000 نابل، تونس",
+      "obtenu": "90 شارع البيئة، 8000 نابل تونس",
+      "signale": true,
+      "confiance": 0.64
+    },
+    {
+      "image": "test_aleatoire/ar_12_basse_res.png",
+      "champ": "adresse",
+      "attendu": "176 شارع البيئة، 1002 تونس العاصمة، تونس",
+      "obtenu": "176 شارع البيئة، 1002 تونس العاصمة تونس",
+      "signale": true,
+      "confiance": 0.66
+    }
+  ],
+  "par_variante": {
+    "propre": {
+      "pipeline": {
+        "documents": 8,
+        "champs_exacts": "24/24",
+        "exactitude_pct": 100.0,
+        "cer_pct": 0.0,
+        "par_champ": {
+          "nom_entreprise": "8/8",
+          "matricule_fiscal": "8/8",
+          "adresse": "8/8"
+        }
+      },
+      "base": {
+        "documents": 8,
+        "champs_exacts": "0/24",
+        "exactitude_pct": 0.0,
+        "cer_pct": 100.0,
+        "par_champ": {
+          "nom_entreprise": "0/8",
+          "matricule_fiscal": "0/8",
+          "adresse": "0/8"
+        }
+      }
+    },
+    "rotation": {
+      "pipeline": {
+        "documents": 6,
+        "champs_exacts": "17/18",
+        "exactitude_pct": 94.4,
+        "cer_pct": 0.19,
+        "par_champ": {
+          "nom_entreprise": "5/6",
+          "matricule_fiscal": "6/6",
+          "adresse": "6/6"
+        }
+      },
+      "base": {
+        "documents": 6,
+        "champs_exacts": "7/18",
+        "exactitude_pct": 38.9,
+        "cer_pct": 47.53,
+        "par_champ": {
+          "nom_entreprise": "3/6",
+          "matricule_fiscal": "2/6",
+          "adresse": "2/6"
+        }
+      }
+    },
+    "flou": {
+      "pipeline": {
+        "documents": 6,
+        "champs_exacts": "17/18",
+        "exactitude_pct": 94.4,
+        "cer_pct": 0.2,
+        "par_champ": {
+          "nom_entreprise": "5/6",
+          "matricule_fiscal": "6/6",
+          "adresse": "6/6"
+        }
+      },
+      "base": {
+        "documents": 6,
+        "champs_exacts": "3/18",
+        "exactitude_pct": 16.7,
+        "cer_pct": 84.1,
+        "par_champ": {
+          "nom_entreprise": "1/6",
+          "matricule_fiscal": "1/6",
+          "adresse": "1/6"
+        }
+      }
+    },
+    "bruit": {
+      "pipeline": {
+        "documents": 6,
+        "champs_exacts": "15/18",
+        "exactitude_pct": 83.3,
+        "cer_pct": 2.71,
+        "par_champ": {
+          "nom_entreprise": "5/6",
+          "matricule_fiscal": "6/6",
+          "adresse": "4/6"
+        }
+      },
+      "base": {
+        "documents": 6,
+        "champs_exacts": "0/18",
+        "exactitude_pct": 0.0,
+        "cer_pct": 100.0,
+        "par_champ": {
+          "nom_entreprise": "0/6",
+          "matricule_fiscal": "0/6",
+          "adresse": "0/6"
+        }
+      }
+    },
+    "ombre": {
+      "pipeline": {
+        "documents": 6,
+        "champs_exacts": "17/18",
+        "exactitude_pct": 94.4,
+        "cer_pct": 0.19,
+        "par_champ": {
+          "nom_entreprise": "6/6",
+          "matricule_fiscal": "6/6",
+          "adresse": "5/6"
+        }
+      },
+      "base": {
+        "documents": 6,
+        "champs_exacts": "0/18",
+        "exactitude_pct": 0.0,
+        "cer_pct": 100.0,
+        "par_champ": {
+          "nom_entreprise": "0/6",
+          "matricule_fiscal": "0/6",
+          "adresse": "0/6"
+        }
+      }
+    },
+    "basse_res": {
+      "pipeline": {
+        "documents": 6,
+        "champs_exacts": "16/18",
+        "exactitude_pct": 88.9,
+        "cer_pct": 0.37,
+        "par_champ": {
+          "nom_entreprise": "6/6",
+          "matricule_fiscal": "6/6",
+          "adresse": "4/6"
+        }
+      },
+      "base": {
+        "documents": 6,
+        "champs_exacts": "8/18",
+        "exactitude_pct": 44.4,
+        "cer_pct": 47.57,
+        "par_champ": {
+          "nom_entreprise": "3/6",
+          "matricule_fiscal": "3/6",
+          "adresse": "2/6"
+        }
+      }
+    },
+    "photo_mixte": {
+      "pipeline": {
+        "documents": 6,
+        "champs_exacts": "17/18",
+        "exactitude_pct": 94.4,
+        "cer_pct": 0.19,
+        "par_champ": {
+          "nom_entreprise": "6/6",
+          "matricule_fiscal": "6/6",
+          "adresse": "5/6"
+        }
+      },
+      "base": {
+        "documents": 6,
+        "champs_exacts": "9/18",
+        "exactitude_pct": 50.0,
+        "cer_pct": 43.1,
+        "par_champ": {
+          "nom_entreprise": "4/6",
+          "matricule_fiscal": "3/6",
+          "adresse": "2/6"
+        }
+      }
+    }
+  },
+  "validation": {
+    "documents": 44,
+    "acceptes_automatiquement": 23,
+    "acceptes_avec_erreur": 0,
+    "temps_moyen_s": 3.61,
+    "fiches": {
+      "documents": 2,
+      "acceptes_automatiquement": 1,
+      "acceptes_avec_erreur": 0
+    },
+    "variantes": {
+      "documents": 12,
+      "acceptes_automatiquement": 6,
+      "acceptes_avec_erreur": 0
+    },
+    "test_aleatoire": {
+      "documents": 30,
+      "acceptes_automatiquement": 16,
+      "acceptes_avec_erreur": 0
+    }
+  }
+}
