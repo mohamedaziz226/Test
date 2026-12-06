@@ -1,4 +1,4 @@
-# ING-02 – Onboarding intelligent par OCR
+# Onboarding intelligent par OCR
 
 Extraction du **nom de l'entreprise**, du **matricule fiscal** et de l'**adresse** depuis des fiches en français et en arabe, avec sortie JSON.
 Toutes les données sont fictives.
